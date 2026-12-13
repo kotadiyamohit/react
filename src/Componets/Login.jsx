@@ -35,17 +35,7 @@ const Login = ({ onSwitch }) => {
             </button>
           </div>
         </div>
-        <div className="input-group"> 
-          <label>confind password</label>
-          <div className='password-wrapper'>
-            <input type={showPassword ? 'text' :'password'} placeholder='Enter your copassword' value={password} onChange={(e) => setPassword(e.target.value)} required/>
-            <button type='button' className='eye-btn' onClick={() => setShowPassword(!showPassword)}>
-              {showPassword ? <EyeOff size={18} /> : <Eye size={18}/>}
-            </button>
-            
-
-          </div>
-        </div>
+       
 
         <button type="submit" className="login-btn">Login</button>
 
