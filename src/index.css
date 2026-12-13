@@ -61,7 +61,7 @@
 }
 
 .input-group input:focus {
-  border-color: #111; /* ક્લિક કરો ત્યારે બોર્ડર કાળી થશે */
+  border-color: #111; 
 }
 
 .login-btn {
@@ -80,7 +80,7 @@
   background-color: #333;
 }
 
-/* પાસવર્ડ બોક્સ અને આંખના આઇકોન માટે */
+
 .password-wrapper {
   position: relative;
   display: flex;
@@ -89,7 +89,7 @@
 
 .password-wrapper input {
   width: 100%;
-  padding-right: 40px; /* આઇકોન માટે જમણી બાજુ જગ્યા */
+  padding-right: 40px; 
 }
 
 .eye-btn {
@@ -103,7 +103,7 @@
   align-items: center;
 }
 
-/* નીચેની Login / Sign Up લિંક માટે */
+
 .toggle-text {
   text-align: center;
   font-size: 13px;
