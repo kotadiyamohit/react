@@ -1,17 +1,119 @@
-*{
+@import "tailwindcss";
+
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'helvetica neue';
-  color: #fff;
+  font-family: Arial, sans-serif;
 }
 
-html,
-body{
+.login-container {
+  height: 100vh;
   width: 100%;
-  height: 100%;
+  background-color: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
-body{
-  background-color: #111;
+
+.login-card {
+  background-color: #fff;
+  width: 350px;
+  padding: 35px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login-card h2 {
+  font-size: 24px;
+  color: #111;
   text-align: center;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #777;
+  text-align: center;
+  margin-top: -10px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input-group label {
+  font-size: 13px;
+  font-weight: bold;
+  color: #333;
+}
+
+.input-group input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+}
+
+.input-group input:focus {
+  border-color: #111; /* ક્લિક કરો ત્યારે બોર્ડર કાળી થશે */
+}
+
+.login-btn {
+  background-color: #111;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.login-btn:hover {
+  background-color: #333;
+}
+
+/* પાસવર્ડ બોક્સ અને આંખના આઇકોન માટે */
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding-right: 40px; /* આઇકોન માટે જમણી બાજુ જગ્યા */
+}
+
+.eye-btn {
+  position: absolute;
+  right: 12px;
+  background: transparent;
+  border: none;
+  color: #666;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+/* નીચેની Login / Sign Up લિંક માટે */
+.toggle-text {
+  text-align: center;
+  font-size: 13px;
+  color: #666;
+  margin-top: 5px;
+}
+
+.toggle-text span {
+  color: #111;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: underline;
 }
